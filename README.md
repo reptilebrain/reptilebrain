@@ -1,51 +1,53 @@
 # Hi, I'm P-A
 
-I build small tools for Linux and Windows, usually to solve annoyances in my own workflow.
+I've been working with computers, networks and Linux for decades. These days, I build practical tools, experiment with hardware and develop software that solves problems in my own workflow.
 
-I prefer software that is predictable, cautious and easy to understand. That usually means dry-run support where it makes sense, validation before changes, isolated tests, CI and as few dependencies as practical.
+I prefer predictable software, cautious defaults, minimal dependencies and clear documentation. I also enjoy finding new uses for hardware that others might consider obsolete.
 
-## Projects
+## WatchGuard XTM 330 – OpenWrt
+
+A collection of independent projects bringing additional hardware functionality to the WatchGuard XTM 330 running OpenWrt.
+
+| Project | Description |
+| --- | --- |
+| [luci-app-xtm330](https://github.com/reptilebrain/luci-app-xtm330) | LuCI dashboard and hardware management. |
+| [xtm330-lcd](https://github.com/reptilebrain/xtm330-lcd) | LCD, keypad and physical front panel control. |
+| [xtm330-fan-control](https://github.com/reptilebrain/xtm330-fan-control) | Hardware-based thermal management and fan control. |
+
+All three projects are available as OpenWrt APK packages, with technical documentation and hardware test reports.
+
+## System administration and utilities
 
 ### [flymount](https://github.com/reptilebrain/flymount)
-
-A Bash tool for managing SSHFS mounts on Linux with strict validation, plan-first behaviour and cautious defaults.
+A Bash tool for managing SSHFS mounts on Linux with strict validation and cautious defaults.
 
 ### [mariadb-tool](https://github.com/reptilebrain/mariadb-tool)
-
-A Go CLI for safely creating paired MariaDB databases and users with fail-closed checks and careful reconciliation.
-
-### [desktop-cleanup](https://github.com/reptilebrain/desktop-cleanup)
-
-PowerShell scripts for keeping a Windows desktop tidy by sorting media into folders and recycling unwanted desktop shortcuts without silently overwriting anything.
-
-### [obsidian-inbox-import](https://github.com/reptilebrain/obsidian-inbox-import)
-
-A small PowerShell tool that moves text files into an Obsidian inbox while deliberately leaving organisation to Obsidian and the user.
-
-### [xtm330-fan-control](https://github.com/reptilebrain/xtm330-fan-control)
-
-A small OpenWrt init script that configures temperature-controlled fans on a WatchGuard XTM 330, leaving the hardware to handle fan speeds without a background process.
+A Go CLI for safely creating paired MariaDB databases and users with fail-closed checks.
 
 ### [sitemap-cache-warmer](https://github.com/reptilebrain/sitemap-cache-warmer)
+A dependency-free Python CLI for warming eligible web caches and inspecting HTTP cache behaviour.
 
-A dependency-free Python CLI that fetches sitemap pages and images to warm eligible caches, reports HTTP and cache headers, and exports JSON or CSV results.
+### [desktop-cleanup](https://github.com/reptilebrain/desktop-cleanup)
+PowerShell scripts for keeping a Windows desktop tidy without silently overwriting files.
+
+### [obsidian-inbox-import](https://github.com/reptilebrain/obsidian-inbox-import)
+A small PowerShell tool for importing text files into an Obsidian inbox.
 
 ## General approach
 
-- Small tools that do one thing
+- Small, focused tools
 - Cautious defaults
 - Dry-run or plan-first workflows where useful
 - Fail rather than guess
 - Automated tests and CI
 - Clear documentation
 - Minimal dependencies
+- Hardware reuse where practical
 
-Most of these tools started because I wanted something simple to behave in a very specific and predictable way.
+Most of these projects started because I wanted something simple to behave in a very specific and predictable way.
 
 Apparently that is how repositories happen.
 
 ## Elsewhere
 
-More projects, technical notes and longer write-ups:
-
-[**hardhq.com**](https://www.hardhq.com/)
+[**HardHQ**](https://www.hardhq.com/) — Projects, technical notes and experiments.
