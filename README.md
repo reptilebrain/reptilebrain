@@ -4,6 +4,17 @@ I've been working with computers, networks and Linux for decades. These days, I 
 
 I prefer predictable software, cautious defaults, minimal dependencies and clear documentation. I also enjoy finding new uses for hardware that others might consider obsolete.
 
+## Concrete CMS
+
+### [Editorial Markdown](https://github.com/reptilebrain/concretecms-editorial-markdown)
+
+I wanted to publish an article once and make it available as both HTML and Markdown. Editorial Markdown generates Markdown locally from public Concrete CMS pages. It can also publish a text index and a paginated JSON list.
+
+Try adding `.md` to the address of either article.
+
+- HardHQ — [Hello World](https://www.hardhq.com/blog/hello-world) · [Markdown](https://www.hardhq.com/blog/hello-world.md)
+- Nordic Forest Echoes — [Familiar Places, New Perspectives](https://www.nordicforestechoes.com/blog/familiar-places-new-perspectives) · [Markdown](https://www.nordicforestechoes.com/blog/familiar-places-new-perspectives.md)
+
 ## WatchGuard XTM 330 – OpenWrt
 
 A collection of independent projects bringing additional hardware functionality to the WatchGuard XTM 330 running OpenWrt.
@@ -14,7 +25,7 @@ A collection of independent projects bringing additional hardware functionality 
 | [xtm330-lcd](https://github.com/reptilebrain/xtm330-lcd) | LCD, keypad and physical front panel control. |
 | [xtm330-fan-control](https://github.com/reptilebrain/xtm330-fan-control) | Hardware-based thermal management and fan control. |
 
-All three projects are available as OpenWrt APK packages, with technical documentation and hardware test reports.
+All three projects are available as OpenWrt packages from the [HardHQ APK repository](https://apk.hardhq.com/), with technical documentation and hardware test reports.
 
 ## System administration and utilities
 
@@ -51,3 +62,5 @@ Apparently that is how repositories happen.
 ## Elsewhere
 
 [**HardHQ**](https://www.hardhq.com/) — Projects, technical notes and experiments.
+
+[**Nordic Forest Echoes**](https://www.nordicforestechoes.com/) — Field recordings, photography and films from western Sweden.
